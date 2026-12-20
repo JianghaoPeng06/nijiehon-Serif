@@ -1,0 +1,21 @@
+@font-face {
+  font-family: "nijiehon Serif Variable";
+  src: url("nijiehon-Serif-Roman.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "nijiehon Serif Variable";
+  src: url("nijiehon-Serif-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+}
+.nijiehon-display {
+  font-family: "nijiehon Serif Variable", serif;
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 48;
+  font-weight: 400;
+  font-synthesis: none;
+}

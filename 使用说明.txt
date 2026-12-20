@@ -1,0 +1,41 @@
+﻿nijiehon Serif Variable 0.401 · Display C
+彩虹绘本 · 正式发布版 · SIL OFL 1.1
+
+这款字体完全免费，商用也免费！
+
+如果有人单独收了你的字体费，赶紧去找他！罚他把钱退给你，再把「彩虹绘本免费」念三遍。
+
+随字体一同提供的软件、书籍或设计服务可以收费。字体许可详见 OFL.txt。
+
+首次使用请选 Display Regular 400 / 48
+部分旧软件会停在 Text Light 300 / 16，显示偏细。网页请将两个 WOFF2 与 CSS 放在同一目录，并使用
+<link rel="stylesheet" href="nijiehon.css">
+<h1 class="nijiehon-display">nijiehon</h1>
+加粗可在样式表末尾写 h1.nijiehon-display { font-weight: 700; }
+单独设置 font-variation-settings: "wght" 700 会覆盖类中固定的 "opsz" 48。
+
+试排与安装
+双击 index.html 直接试排。正文、标题、品牌名都可以直接编辑。
+Word 推荐只安装 Office 目录内的四个静态 TTF，选择 nijiehon Serif Office。它们固定为 Display 48，字重为 400 与 700。
+支持可变字体的桌面软件使用 Roman、Italic 两个 TTF。建议先停用同名字族的旧版，再安装新版。网页使用两个 WOFF2 和 nijiehon.css。字体名为 nijiehon Serif Variable。部分旧软件只显示内部起点 Text Light。
+
+Display 是设计基准
+请选 Display Regular，或设 wght 400、opsz 48。试排页和 CSS 的 .nijiehon-display 均固定该光学字号。字体内部默认坐标为 Text Light 300 / 16。软件可能随字号自动调整 opsz，如需固定标题字形，请关闭自动光学字号并明确指定 48。
+
+文件与轴
+正体和斜体各一份可变字体。每份提供字重 wght 300–800、光学字号 opsz 16–48。斜体通过样式切换，角度为右倾 10°。每个文件都按下列顺序提供 12 个预设。
+Text        Light 300   Regular 400   Medium 500   Semibold 600   Bold 700   Extrabold 800
+Display     Light 300   Regular 400   Medium 500   Semibold 600   Bold 700   Extrabold 800
+
+字形功能
+默认圆点 j 与上扬横画 e。ss01 选星形 j，ss02 选平横 e。标准连字 liga 支持连续 f。默认使用比例旧式数字，lnum 切换齐线，tnum 切换等宽，frac 启用分数。
+通过 dlig 输入 :logo:、:nijiehon:、:sun:、:ne:、:seal: 或 :mark:。五个品牌图形保持固定。直接输入 nijiehon 可查看字重变化。
+
+校样范围
+英文字母、数字、常用拉丁重音和符号。字体保留 681 个字符映射、949 个字形和 23 项 OpenType 功能。本次完成数字轮廓、曲线、粗细衔接及间距调整。斜体以倾斜轮廓为基础，另绘单层 a 及相关变体。实印、InDesign 和 Figma 尚未验证。Word 中可变字体可能回退，请使用 Office 静态版。
+
+字体沿用 SIL Open Font License 1.1。太阳图形改编自 Noto Sans Cuneiform。版权与许可见 OFL.txt。
+
+打印与兼容性检查
+用浏览器打开 proof.html，按 A4 原大打印，关闭页眉页脚。对照 InDesign、Word、Figma 中同一行文字，记录软件版本、默认字重、斜体 a、轴设置、连字和导出后的换行。无法设置的轴请单独注明。
+品牌码位和图片文件名见 CHANGELOG.md。

@@ -1,0 +1,95 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>nijiehon Serif · Display 48 · Display C</title>
+<style>
+#proof{border-top:1px solid var(--line);padding:28px 0}
+#proof p{margin:0;line-height:1.17;font-family:Niji;font-weight:800;font-size:clamp(26px,7.6vw,110px);font-variation-settings:'wght' 800,'opsz' 48;white-space:nowrap}
+#proof article{display:grid;grid-template-columns:15% 85%;align-items:center;margin:20px 0}
+#proof #before{font-weight:400;font-variation-settings:'opsz' 48}#proof .new{color:var(--red)}
+#proof .guide{color:#63594b;font-size:13px;line-height:1.8;max-width:72em}
+#ladder{border-top:1px solid var(--line);padding-top:20px;margin-bottom:25px}
+#ladder button{display:grid;grid-template-columns:15% 85%;align-items:center;width:100%;padding:10px 0;text-align:left;border-bottom:1px solid #ded9cf;border-radius:0}
+#ladder span{font:clamp(19px,4.15vw,62px)/1.24 Niji;white-space:nowrap}
+#ladder button:hover{background:transparent;color:var(--red)}
+@media(max-width:640px){#proof article{display:block}#proof p{font-size:9.4vw;margin-top:10px}#ladder span{font-size:4.25vw}#ladder .weightname{display:none}.line .group{gap:7px}}
+
+@font-face{font-family:Niji;font-weight:300 800;font-style:normal;src:url(nijiehon-Serif-Roman.woff2) format("woff2")}
+@font-face{font-family:Niji;font-weight:300 800;font-style:italic;src:url(nijiehon-Serif-Italic.woff2) format("woff2")}
+*{box-sizing:border-box}body{--red:#a5412e;--line:#cec7b9;background:#f7f4eb;color:#29251e;margin:0;font:14px/1.5 Arial,"Microsoft YaHei",sans-serif;font-optical-sizing:none;font-synthesis:none}main{max-width:1460px;margin:auto;padding:0 5vw 50px}
+header,nav,.line,.bar,.group,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:24px 0 20px;border-bottom:1px solid}h1{font:400 28px Niji;margin:0}b{font-weight:500}h1 b{font:400 28px Niji;color:var(--red);margin-right:9px}button,select{border:none;background:none;color:inherit;font:inherit;cursor:pointer}button{padding:6px 12px;border-radius:4px}button[aria-pressed=true]{background:#342e25;color:#fff}button:not([aria-pressed=true]):hover{color:var(--red);background:#eae3d6}button:focus-visible,select:focus-visible{outline:2px solid var(--red)}nav{gap:3px}select{border-bottom:1px solid var(--line);padding:6px 12px 6px 1px}.line{margin-top:24px}small,output,footer{font:12px/1.5 Consolas,monospace;letter-spacing:.04em}small,footer{color:#746b5f}output{color:var(--red);font-size:15px}.bar{border-top:1px solid var(--line);padding:14px 0;color:#60584c;font-size:13px}.group{justify-content:flex-start;gap:18px}
+#sample{font:400 14vw/1.17 Niji;min-height:clamp(225px,26vw,422px);padding:3vw .15em;display:grid;align-content:center;text-align:center;overflow-wrap:anywhere;white-space:pre-wrap;outline:none;caret-color:var(--red)}
+#sample:focus{background:#f4efe3}#sample:empty:after{content:'nijiehon';opacity:.23}
+.controls{border-top:1px solid;border-bottom:1px solid;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:4vw;padding:26px 0}
+input[type=range]{appearance:none;width:100%;margin:22px 0 10px;height:2px;background:#aba393;cursor:pointer;accent-color:var(--red)}
+input::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border-radius:50%;background:var(--red)}
+input[type=checkbox]{accent-color:var(--red);vertical-align:-2px;margin:0 6px 0 0}label{cursor:pointer}.controls small{padding-left:7px}
+#reset{color:var(--red)}.duo{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin:35px 0}.duo article{min-width:0}.duo p{font:400 clamp(33px,4.7vw,78px)/1.2 Niji;margin:14px 0;overflow-wrap:anywhere}.duo .note{font:400 clamp(18px,1.65vw,25px)/1.45 Niji;max-width:42em}footer{border-top:1px solid var(--line);padding-top:16px}a{color:var(--red);text-decoration:none} [hidden]{display:none!important}
+@media(max-width:720px){.duo{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr;gap:24px}.group{gap:10px}header{padding:16px 0}.line{margin-top:12px}button{padding:6px 9px}small{font-size:11px}.controls small{display:none}#sample{min-height:185px}h1{font-size:24px}}
+h1,h1 b,#ladder span{font-optical-sizing:none;font-variation-settings:"opsz" 48}
+#sample,#proof p,.duo p,.duo .note{font-optical-sizing:none}
+.bar,.bar .group{flex-wrap:wrap}.bar label{white-space:nowrap}</style>
+<main><header><h1><b>&#xe201;</b>nijiehon Serif</h1><nav><button data-mode="0">正体 Roman</button><button data-mode="1">斜体 Italic</button></nav></header>
+<aside style="margin:16px 0;padding:10px 14px;border-left:3px solid var(--red);background:#f1ecdf;line-height:1.7"><strong style="color:var(--red)">这款字体完全免费，商用也免费！</strong> 如果有人单独收了你的字体费，赶紧去找他！罚他把钱退给你，再把「彩虹绘本免费」念三遍。<br><small>随字体一同提供的软件、书籍或设计服务可以收费。字体许可详见 OFL.txt。</small></aside>
+<div class="line"><div class="group"><select id="preset" aria-label="字重预设"></select><select id="opt" aria-label="光学字号预设"><option value="48">Display 48</option><option value="16">Text 16</option><option value="0" disabled>自定义</option></select></div><div class="group"><a href="proof.html">打印校样</a><a id="compare" href="#proof">查看修形</a><small id="spec"></small> <button id="reset">重置</button></div></div>
+<div id="sample" role="textbox" aria-label="试排文字" contenteditable="plaintext-only" spellcheck="false">nijiehon</div>
+<div class="bar"><div class="group"><span>点击上方文字编辑</span><select id="examples" aria-label="试排内容"><option value="nijiehon">品牌名</option><option>() [] {}</option><option>R &amp; S</option><option>ij &amp; ij</option><option>.,:;!?…</option><option value="(ij) &amp; 35.68">细节对照</option><option value="Seofnij">曲线与笔触</option><option value="Hamburg">比例</option><option value="affinity">连字</option><option value="fffffff">连续 f</option><option value="aegj &amp; Q">字形</option><option value="0123456789">数字</option><option value="Café Noël">重音</option><option value=":logo:">固定字标 :logo:</option><option value=":nijiehon:">:nijiehon:</option><option value=":sun:">:sun:</option><option value=":ne:">:ne:</option><option value=":seal:">:seal:</option><option value=":mark:">:mark:</option><option value="1/2 3/4 5/8">分数 1/2</option></select></div>
+<div class="group"><label><input id="liga" type="checkbox" checked>标准连字</label><label><input id="ss01" type="checkbox">星形 j</label><label><input id="ss02" type="checkbox">平横 e</label><label><input id="lnum" type="checkbox">齐线数字</label><label><input type="checkbox" id="tnum">等宽数字</label><label><input type="checkbox" id="zero">斜线零</label><label><input type="checkbox" id="frac">分数</label><label><input id="dlig" type="checkbox">品牌代码</label></div></div>
+<div class="controls" id="controls"></div>
+<section class="duo"><article><small>01 &nbsp; ROMAN &nbsp; / &nbsp; DISPLAY 48</small><p>Morning light</p><div class="note">A little sun slipped between the leaves and landed on the first page of her book.</div></article>
+<article><small>02 &nbsp; ITALIC &nbsp; / &nbsp; DISPLAY 48</small><p style="font-style:italic">Morning light</p><div class="note" style="font-style:italic">A little sun slipped between the leaves and landed on the first page of her book.</div></article></section>
+<section id="proof"><div class="line"><small>03 &nbsp; REGULAR / EXTRABOLD &nbsp; · &nbsp; DISPLAY 48</small><button id="review">用这组字试排 ↑</button></div>
+<article><small>400</small><p id="before">(ij) &amp; 35.68</p></article>
+<article><small class="new">800</small><p>(ij) &amp; 35.68</p></article>
+<div class="guide">选择 400 或 800，在同一光学字号下检查端点、圆点与字腔。</div></section>
+<section id="ladder"><div class="line"><small>04 &nbsp; WEIGHTS &nbsp; / &nbsp; DISPLAY 48</small><small>选择字重试排 ↑</small></div></section>
+<footer><span>NIJIEHON &nbsp; / &nbsp; SERIF VARIABLE &nbsp; Display C</span><span>试排默认 Display Regular 400 / 48 &nbsp; · &nbsp; 字体内部起点 Text Light 300 / 16</span></footer></main>
+<script>
+const $=s=>document.getElementById(s),sample=$('sample'),features=['liga','ss01','ss02','lnum','tnum','zero','frac','dlig'],weights=['Light','Regular','Medium','Semibold','Bold','Extrabold']
+let mode=0
+function jump(){window.scrollTo({top:0,behavior:'smooth'})}
+$('review').onclick=()=>{reset();sample.textContent='(ij) & 35.68';$('examples').value=sample.textContent;$('size').value=Math.round(Math.min(155,innerWidth*.103));$('wght').value=800;update();jump()}
+weights.forEach((name,i)=>{
+ const b=document.createElement('button'),w=300+100*i
+ b.innerHTML='<small>'+w+' <small class="weightname">'+name+'</small></small><span style="font-weight:'+w+'">nijiehon &nbsp; Feeling &amp; form &nbsp; 01</span>'
+ b.onclick=()=>{select(mode);$('wght').value=w;update();jump()}
+ $('ladder').append(b)
+})
+for(const [id,cn,lo,hi,value] of [['wght','字重',300,800,400],['opsz','光学字号',16,48,48],['size','字号',12,320,156]]){
+ $('controls').insertAdjacentHTML('beforeend','<label id="row'+id+'"><div class="bar" style="padding:0;border:0"><span>'+cn+'<small>'+id+'</small></span><output id="v'+id+'"></output></div><input type="range" min="'+lo+'" max="'+hi+'" value="'+value+'" id="'+id+'"></label>')
+}
+function update(){
+ const w=+$('wght').value,o=+$('opsz').value,s=+$('size').value
+ $('preset').value=w%100?'0':w
+ $('opt').value=[16,48].includes(o)?o:'0'
+ for(const k of ['wght','opsz','size'])$('v'+k).value=$(k).value+({size:' px'}[k]||'')
+ sample.style.fontStyle=mode===1?'italic':'normal'
+ sample.style.fontSize=s+'px'
+ sample.style.fontWeight=w
+ sample.style.fontVariationSettings='"opsz" '+o
+ sample.style.fontFeatureSettings=features.map(k=>'"'+k+'" '+(Number($(k).checked))).join(',')
+ $('spec').textContent=(o==48?'DISPLAY':o==16?'TEXT':'OPSZ')+' '+o
+ document.querySelectorAll('.duo p,.note').forEach(t=>{t.style.fontWeight=w;t.style.fontVariationSettings='"opsz" 48, "wght" '+w})
+}
+function select(m){
+ mode=m
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i==m))
+ $('preset').innerHTML='<option disabled value="0">自定义字重</option>'+weights.map((w,i)=>'<option value="'+(300+i*100)+'">'+(300+i*100)+' '+w+'</option>').join('')
+ update()
+}
+function reset(){
+ for(const k of features)$(k).checked=k=='liga'
+ for(const k of ['wght','opsz'])$(k).value=$(k).defaultValue
+ $('size').value=Math.min(248,Math.round(innerWidth*.163))
+ sample.textContent='nijiehon';$('examples').selectedIndex=0;select(0)
+}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>select(i))
+$('reset').onclick=reset
+$('opt').onchange=()=>{$('opsz').value=$('opt').value;update()}
+$('preset').onchange=()=>{$('wght').value=$('preset').value;update()}
+$('examples').onchange=()=>{sample.textContent=$('examples').value;$('dlig').checked=sample.textContent.startsWith(':');$('frac').checked=sample.textContent.includes('/');$('size').value=Math.round(Math.min(248,innerWidth*(sample.textContent.length>=12?.103:sample.textContent.length>=9?.126:.163)));update()}
+document.querySelectorAll('input').forEach(i=>i.oninput=update)
+reset()
+if(location.search.includes('display=800')){$('review').click()}
+</script></html>
+
+

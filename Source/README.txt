@@ -1,0 +1,1 @@
+Roman.ttx 和 Italic.ttx 是当前完整可编辑源。Python 3.12 安装 requirements.txt 后运行 python build.py 重建 TTF、WOFF2 和 Office 静态字体。无需旧版字体或参考字体。

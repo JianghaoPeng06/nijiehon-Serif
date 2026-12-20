@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>nijiehon Serif · 小字号校样</title><link rel="stylesheet" href="nijiehon.css">
+<style>
+@page{size:A4;margin:16mm}body{max-width:178mm;margin:4vw auto;padding:0 4vw;font:10pt/1.6 Arial,sans-serif}nav{float:right}a{color:#963825}h1{font-size:25pt;margin:0}section{border-top:1px solid #aaa;padding:3mm 0;break-inside:avoid}div.nijiehon-display{font-variation-settings:"opsz" 16;line-height:1.65}small{letter-spacing:.06em} @media print{nav{display:none}body{margin:0;padding:0}}
+.display-row{font-size:16pt;line-height:1.45}
+.lining{font-feature-settings:"lnum" 1}
+.slash{font-feature-settings:"lnum" 1,"zero" 1}
+@media print{
+  section{padding:1.6mm 0}
+  p{margin:1mm 0}
+  div.nijiehon-display{line-height:1.45}
+  .display-row{white-space:nowrap}
+}
+</style>
+<nav><a href="index.html">返回试排</a>　<button onclick="print()">打印</button></nav>
+<h1 class="nijiehon-display">nijiehon Serif</h1>
+<p>Display C　 /　Roman &amp; Italic　 /　A4 · 100%</p>
+<p>检查斜横 e 的开口、连续 f 的接缝与旧式数字的留白。每组上行为正体，下行为斜体。</p>
+<main></main>
+<script>
+const line='Coffee at five. The office offers free refills.　ff fff ffff　0123456789'
+for(const weight of [400,700]) for(const size of [8,9,10,12]){
+ const row=document.createElement('section')
+ row.innerHTML='<small>Text 16　 /　'+size+' pt　 /　'+weight+'</small><div class="nijiehon-display" style="font-size:'+size+'pt;font-weight:'+weight+'">'+line+'<br><i>'+line+'</i></div>'
+ document.querySelector('main').append(row)
+}
+const display='(&amp;) [ij] {35}　<span class="lining">0123456789　O0</span>　<span class="slash">O0 1008</span>'
+for(const weight of [400,800]){
+ const row=document.createElement('section')
+ row.innerHTML='<small>Display 48　 /　16 pt　 /　'+weight+'　 ·　括号与 &amp;　 ·　齐线数字 lnum　 ·　斜线零 lnum + zero</small><div class="nijiehon-display display-row" style="font-weight:'+weight+'">'+display+'<br><i>'+display+'</i></div>'
+ document.querySelector('main').append(row)
+}
+</script>
+<section>日期 __________　纸张 __________　设备 __________　备注 _____________________</section></html>
+
