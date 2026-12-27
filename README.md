@@ -1,6 +1,6 @@
 # nijiehon Serif · 彩虹绘本
 
-**0.401 · Display C**　｜　SIL Open Font License 1.1
+**0.402 · Display C**　｜　SIL Open Font License 1.1
 
 nijiehon 的意思是「彩虹绘本」。这是一款拉丁衬线字体，覆盖英文字母、常用拉丁重音、数字和符号，不包含汉字字库。
 

@@ -1,4 +1,4 @@
-﻿nijiehon Serif Variable 0.401 · Display C
+﻿nijiehon Serif Variable 0.402 · Display C
 彩虹绘本 · 正式发布版 · SIL OFL 1.1
 
 这款字体完全免费，商用也免费！
@@ -32,7 +32,7 @@ Display     Light 300   Regular 400   Medium 500   Semibold 600   Bold 700   Ext
 通过 dlig 输入 :logo:、:nijiehon:、:sun:、:ne:、:seal: 或 :mark:。五个品牌图形保持固定。直接输入 nijiehon 可查看字重变化。
 
 校样范围
-英文字母、数字、常用拉丁重音和符号。字体保留 681 个字符映射、949 个字形和 23 项 OpenType 功能。本次完成数字轮廓、曲线、粗细衔接及间距调整。斜体以倾斜轮廓为基础，另绘单层 a 及相关变体。实印、InDesign 和 Figma 尚未验证。Word 中可变字体可能回退，请使用 Office 静态版。
+英文字母、数字、常用拉丁重音和符号。字体保留 681 个字符映射、949 个字形和 24 项 OpenType 功能。本次完成数字轮廓、曲线、粗细衔接及间距调整。斜体使用单层 a 和 g，共用拱肩与弧形收笔。实印、InDesign 和 Figma 尚未验证。Word 中可变字体可能回退，请使用 Office 静态版。
 
 字体沿用 SIL Open Font License 1.1。太阳图形改编自 Noto Sans Cuneiform。版权与许可见 OFL.txt。
 
