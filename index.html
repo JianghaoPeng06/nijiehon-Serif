@@ -1,5 +1,7 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>nijiehon Serif · Display 48 · Display C</title>
+<link rel="icon" href="data:,"><title>nijiehon Serif · 彩虹绘本｜免费商用拉丁衬线字体</title>
+<meta name="description" content="在线试排 nijiehon Serif（nijiehonserif），免费商用的拉丁可变衬线字体。切换正体和斜体，调节字重与光学字号，下载 TTF、Office 静态字体和 WOFF2 网页字体。">
+<link rel="canonical" href="https://jianghaopeng06.github.io/nijiehon-Serif/">
 <style>
 #proof{border-top:1px solid var(--line);padding:28px 0}
 #proof p{margin:0;line-height:1.17;font-family:Niji;font-weight:800;font-size:clamp(26px,7.6vw,110px);font-variation-settings:'wght' 800,'opsz' 48;white-space:nowrap}
@@ -27,9 +29,15 @@ input[type=checkbox]{accent-color:var(--red);vertical-align:-2px;margin:0 6px 0 
 @media(max-width:720px){.duo{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr;gap:24px}.group{gap:10px}header{padding:16px 0}.line{margin-top:12px}button{padding:6px 9px}small{font-size:11px}.controls small{display:none}#sample{min-height:185px}h1{font-size:24px}}
 h1,h1 b,#ladder span{font-optical-sizing:none;font-variation-settings:"opsz" 48}
 #sample,#proof p,.duo p,.duo .note{font-optical-sizing:none}
-.bar,.bar .group{flex-wrap:wrap}.bar label{white-space:nowrap}</style>
-<main><header><h1><b>&#xe201;</b>nijiehon Serif</h1><nav><button data-mode="0">正体 Roman</button><button data-mode="1">斜体 Italic</button></nav></header>
-<aside style="margin:16px 0;padding:10px 14px;border-left:3px solid var(--red);background:#f1ecdf;line-height:1.7"><strong style="color:var(--red)">这款字体完全免费，商用也免费！</strong> 如果有人单独收了你的字体费，赶紧去找他！罚他把钱退给你，再把「彩虹绘本免费」念三遍。<br><small>随字体一同提供的软件、书籍或设计服务可以收费。字体许可详见 OFL.txt。</small></aside>
+.bar,.bar .group{flex-wrap:wrap}.bar label{white-space:nowrap}
+.download{background:var(--red);color:#fff;padding:7px 14px;border-radius:4px;margin-left:10px}
+.download:hover{background:#843220}
+.download:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1 span{font:400 16px "Microsoft YaHei",sans-serif;margin-left:12px}
+@media(max-width:480px){.download{margin-left:4px;padding:6px 9px}nav button{padding:6px}}
+</style>
+<main><header><h1><b>&#xe201;</b>nijiehon Serif<span>彩虹绘本</span></h1><nav><button data-mode="0">正体 Roman</button><button data-mode="1">斜体 Italic</button><a class="download" href="https://github.com/JianghaoPeng06/nijiehon-Serif/releases/latest">下载最新版</a></nav></header>
+<aside style="margin:16px 0;padding:10px 14px;border-left:3px solid var(--red);background:#f1ecdf;line-height:1.7"><strong style="color:var(--red)">这款拉丁衬线字体完全免费，商用也免费！</strong> 如果有人单独收了你的字体费，赶紧去找他！罚他把钱退给你，再把「彩虹绘本免费」念三遍。<br><small>随字体一同提供的软件、书籍或设计服务可以收费。字体许可详见 <a href="OFL.txt">OFL.txt</a>。</small></aside>
 <div class="line"><div class="group"><select id="preset" aria-label="字重预设"></select><select id="opt" aria-label="光学字号预设"><option value="48">Display 48</option><option value="16">Text 16</option><option value="0" disabled>自定义</option></select></div><div class="group"><a href="proof.html">打印校样</a><a id="compare" href="#proof">查看修形</a><small id="spec"></small> <button id="reset">重置</button></div></div>
 <div id="sample" role="textbox" aria-label="试排文字" contenteditable="plaintext-only" spellcheck="false">nijiehon</div>
 <div class="bar"><div class="group"><span>点击上方文字编辑</span><select id="examples" aria-label="试排内容"><option value="nijiehon">品牌名</option><option>() [] {}</option><option>R &amp; S</option><option>ij &amp; ij</option><option>.,:;!?…</option><option value="(ij) &amp; 35.68">细节对照</option><option value="Seofnij">曲线与笔触</option><option value="Hamburg">比例</option><option value="affinity">连字</option><option value="fffffff">连续 f</option><option value="aegj &amp; Q">字形</option><option value="0123456789">数字</option><option value="Café Noël">重音</option><option value=":logo:">固定字标 :logo:</option><option value=":nijiehon:">:nijiehon:</option><option value=":sun:">:sun:</option><option value=":ne:">:ne:</option><option value=":seal:">:seal:</option><option value=":mark:">:mark:</option><option value="1/2 3/4 5/8">分数 1/2</option></select></div>

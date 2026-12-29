@@ -2,7 +2,9 @@
 
 **0.402 · Display C**　｜　SIL Open Font License 1.1
 
-nijiehon 的意思是「彩虹绘本」。这是一款拉丁衬线字体，覆盖英文字母、常用拉丁重音、数字和符号，不包含汉字字库。
+nijiehon Serif（也写作 nijiehonserif）是「彩虹绘本」的免费商用拉丁可变衬线字体，覆盖英文字母、常用拉丁重音、数字和符号，不包含汉字字库。
+
+[在线试排](https://jianghaopeng06.github.io/nijiehon-Serif/) · [下载最新版](https://github.com/JianghaoPeng06/nijiehon-Serif/releases/latest)
 
 > **这款字体完全免费，商用也免费！**
 >
