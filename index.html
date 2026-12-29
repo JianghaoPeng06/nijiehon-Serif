@@ -1,4 +1,6 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,"><title>nijiehon Serif · 彩虹绘本｜免费商用拉丁衬线字体</title>
 <meta name="description" content="在线试排 nijiehon Serif（nijiehonserif），免费商用的拉丁可变衬线字体。切换正体和斜体，调节字重与光学字号，下载 TTF、Office 静态字体和 WOFF2 网页字体。">
 <meta name="google-site-verification" content="vpr1hyKTo8rldTUjIS2Bb-q_mO3cUifVdbaOJoINRCk" />
@@ -37,6 +39,8 @@ h1,h1 b,#ladder span{font-optical-sizing:none;font-variation-settings:"opsz" 48}
 h1 span{font:400 16px "Microsoft YaHei",sans-serif;margin-left:12px}
 @media(max-width:480px){.download{margin-left:4px;padding:6px 9px}nav button{padding:6px}}
 </style>
+</head>
+<body>
 <main><header><h1><b>&#xe201;</b>nijiehon Serif<span>彩虹绘本</span></h1><nav><button data-mode="0">正体 Roman</button><button data-mode="1">斜体 Italic</button><a class="download" href="https://github.com/JianghaoPeng06/nijiehon-Serif/releases/latest">下载最新版</a></nav></header>
 <aside style="margin:16px 0;padding:10px 14px;border-left:3px solid var(--red);background:#f1ecdf;line-height:1.7"><strong style="color:var(--red)">这款拉丁衬线字体完全免费，商用也免费！</strong> 如果有人单独收了你的字体费，赶紧去找他！罚他把钱退给你，再把「彩虹绘本免费」念三遍。<br><small>随字体一同提供的软件、书籍或设计服务可以收费。字体许可详见 <a href="OFL.txt">OFL.txt</a>。</small></aside>
 <div class="line"><div class="group"><select id="preset" aria-label="字重预设"></select><select id="opt" aria-label="光学字号预设"><option value="48">Display 48</option><option value="16">Text 16</option><option value="0" disabled>自定义</option></select></div><div class="group"><a href="proof.html">打印校样</a><a id="compare" href="#proof">查看修形</a><small id="spec"></small> <button id="reset">重置</button></div></div>
@@ -99,6 +103,8 @@ $('examples').onchange=()=>{sample.textContent=$('examples').value;$('dlig').che
 document.querySelectorAll('input').forEach(i=>i.oninput=update)
 reset()
 if(location.search.includes('display=800')){$('review').click()}
-</script></html>
+</script>
+</body>
+</html>
 
 
